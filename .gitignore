@@ -1,0 +1,6 @@
+.netlify/
+.DS_Store
+*.xlsx
+*.xls
+*.csv
+.env*
