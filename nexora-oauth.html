@@ -1,0 +1,4 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>Nexora · Autorización</title><style>body{font:16px system-ui;margin:3rem;color:#17253a}p{color:#536174}</style></head><body><h1>Nexora Analytics</h1><p>Regresa a la ventana de Nexora para continuar.</p><script>
+(()=>{const q=new URLSearchParams(location.search),state=q.get("state"),code=q.get("code"),error=q.get("error");history.replaceState(null,"",location.pathname);if(window.opener&&state){window.opener.postMessage({type:"nexora-oauth",state,code,error},location.origin);}})();
+</script></body></html>
